@@ -1,0 +1,17 @@
+<h2>Job Portal</h2>
+
+<form action="/add_job" method="post">
+    <input type="text" name="title" placeholder="Job Title">
+    <input type="text" name="company" placeholder="Company">
+    <button>Add Job</button>
+</form>
+
+<h3>Jobs</h3>
+<ul>
+{% for job in jobs %}
+    <li>{{ job[1] }} at {{ job[2] }}</li>
+{% endfor %}
+</ul>
+
+<a href="/login">Login</a>
+<a href="/register">Register</a>
